@@ -74,7 +74,7 @@
       role: 'Research Assistant',
       topics: ['Transport Equity & Accessibility', 'Transport Policy & Demand Management'],
       researchTitles: ['Enhancing Mobility Amongst Persons with Disability (PWDs) in the Modern Technology Era'],
-      education: ['Public Relations, National Economics University (NEU). Expected graduation: 1/2027. GPA: 3.98/4.00'],
+      education: ['Public Relations, National Economics University (NEU). GPA: 3.98/4.00'],
       awards: ['Consolation Prize, NEU Student Scientific Research Competition 2025','Second Prize, NEU Student Scientific Research Competition 2026'],
       cv: 'assets/cv/nguyen-thu-hang-cv.pdf',
       linkedin: 'https://www.linkedin.com/in/hangnguyen2604/'
@@ -133,6 +133,15 @@
       topics: ['Transport Equity & Accessibility', 'Transport Policy & Demand Management'],
       role: 'Research Assistant - Undergraduate Student',
       linkedin: 'https://www.linkedin.com/in/thuynganvo'
+    },
+    'dinh-gia-linh': {
+      name: 'Dinh Gia Linh',
+      photo: 'assets/images/member/card/gia-linh-card.jpg',
+      role: 'Research Assistant - Undergraduate Student',
+      topics: ['Urban Planning', 'Transport Policy & Demand Management'],
+      researchTitles: ['Passenger Satisfaction and Loyalty Toward Electric Bus Services'],
+      education: ['Bachelor of Business Administration, VinUniversity. Expected graduation: 6/2029'],
+      awards: ["Dean's List, Fall 2025 Semester"]
     }
   };
 

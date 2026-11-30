@@ -4,6 +4,8 @@
 
 Day la static export cua website TUPA. Trang chinh nam o `index.html`; CSS/JS duoc load truc tiep tu file tinh.
 
+URL production de test thuc te cua du an: `https://vinssum.com`.
+
 ## Cau truc thu muc
 
 - `index.html`: trang chu va HTML shell.
@@ -16,7 +18,7 @@ Day la static export cua website TUPA. Trang chinh nam o `index.html`; CSS/JS du
 
 - Giu link asset la relative path de co the mo truc tiep bang browser.
 - Design system dung token trong `css/variables.css`, shared chrome trong `css/theme.css`, va shared content component trong `css/lab-content.css`.
-- Dung Montserrat cho heading, Mulish cho body; palette navy `#0b2448`/`#134d8b`, red CTA `#c72127`, amber accent `#f2a900`.
+- Dung Newsreader cho heading (`--font-heading`), Mulish cho body (`--font-body`); palette navy `#0b2448`/`#134d8b`, CTA `#1468ad`, accent `#9dc7ed`, highlight vang `#f2a900` (`--color-highlight`). Luon dung token trong `css/variables.css` thay vi hard-code.
 - Khi di chuyen asset, cap nhat ca HTML va cac `url(...)` trong CSS.
 - Han che sua file minified neu khong can; neu can, chi sua path/bug nho.
 - Khong thay doi noi dung thuc cua trang khi chi redesign giao dien. `publication.html` va `team.html` chi nhan shared chrome/font neu chua co yeu cau moi.

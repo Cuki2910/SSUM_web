@@ -92,18 +92,18 @@
     .person-card:hover { border-color: #bfd9f1; box-shadow: 0 14px 28px rgba(20, 104, 173, .1); }
     .director-feature .section-head, .team-section[aria-labelledby="assistants-title"] .section-head, .team-section[aria-labelledby="intl-title"] .section-head { justify-content: center; align-items: center; text-align: center; }
     .collab-people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-    .collab-person { position: relative; display: flex; flex-direction: column; align-items: center; padding: 0 18px 26px; border: 1px solid var(--color-border); border-top: 3px solid #f2a900; border-radius: var(--radius-card); background: #fff; text-align: center; overflow: hidden; box-shadow: 0 12px 32px rgba(11, 36, 72, .06); transition: transform .25s ease, box-shadow .25s ease; }
+    .collab-person { position: relative; display: flex; flex-direction: column; align-items: center; padding: 0 18px 26px; border: 1px solid var(--color-border); border-top: 3px solid var(--color-highlight); border-radius: var(--radius-card); background: #fff; text-align: center; overflow: hidden; box-shadow: 0 12px 32px rgba(11, 36, 72, .06); transition: transform .25s ease, box-shadow .25s ease; }
     .collab-person::before { width: calc(100% + 36px); height: 84px; margin: 0 -18px; background: linear-gradient(120deg, #0b2448 0%, #134d8b 100%), #0b2448; content: ''; }
     a.collab-person { color: inherit; text-decoration: none; }
     a.collab-person p::after { display: block; margin-top: 12px; color: #134d8b; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; content: 'LinkedIn \2197'; }
-    a.collab-person:focus-visible { outline: 3px solid #f2a900; outline-offset: 3px; }
+    a.collab-person:focus-visible { outline: 3px solid var(--color-highlight); outline-offset: 3px; }
     .collab-person:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(11, 36, 72, .14); }
     @media (max-width: 900px) { .collab-people { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 520px) { .collab-people { grid-template-columns: 1fr; } }
     .collab-person img, .collab-person__initials { width: 116px; height: 116px; margin: -58px 0 16px; border: 4px solid #fff; border-radius: 50%; box-sizing: border-box; object-fit: cover; object-position: center 20%; background: #eef3f8; box-shadow: 0 6px 18px rgba(11, 36, 72, .18); }
     .collab-person__initials { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #134d8b, #0b2448); color: #fff; font-family: var(--font-heading); font-size: 38px; }
     .collab-person h3 { margin: 0 0 12px; color: #0b2448; font-size: 19px; line-height: 1.25; }
-    .collab-person h3::after { display: block; width: 28px; height: 3px; margin: 10px auto 0; border-radius: 2px; background: #f2a900; content: ''; }
+    .collab-person h3::after { display: block; width: 28px; height: 3px; margin: 10px auto 0; border-radius: 2px; background: var(--color-highlight); content: ''; }
     .collab-person p { margin: 0; color: #526070; font-size: 14px; line-height: 1.5; }
     .section-desc { max-width: 720px; margin: -8px auto 28px; color: #526070; font-size: 16px; line-height: 1.6; text-align: center; }
     .director-feature .section-head h2 { color: #111827; font-size: clamp(26px, 4vw, 42px); line-height: 1.08; }
@@ -302,7 +302,7 @@
                   <dl class="person-details">
                     <dt>Education</dt>
                     <dd><ul>
-                      <li>Public Relations, National Economics University (NEU). Expected graduation: 1/2027. GPA: 3.98/4.00</li>
+                      <li>Public Relations, National Economics University (NEU). GPA: 3.98/4.00</li>
                     </ul></dd>
                     <dt>Current Research</dt>
                     <dd><ul>
@@ -432,6 +432,28 @@
                   </div>
                 </div>
               </article>
+              <article class="person-card is-wide">
+                <img class="person-photo" src="assets/images/member/cutout/gia-linh-card-cutout.png" alt="Dinh Gia Linh">
+                <div class="person-body">
+                  <h3>Dinh Gia Linh</h3>
+                  <p class="person-role">Research Assistant - Undergraduate Student</p>
+                  <dl class="person-details">
+                    <dt>Education</dt>
+                    <dd><ul>
+                      <li>Bachelor of Business Administration, VinUniversity. Expected graduation: 6/2029</li>
+                    </ul></dd>
+                    <dt>Current Research</dt>
+                    <dd><ul>
+                      <li>Passenger Satisfaction and Loyalty Toward Electric Bus Services</li>
+                    </ul></dd>
+                  </dl>
+                  <div class="tag-row" aria-label="Research interests"><span>Urban Planning</span><span>Transport Policy &amp; Demand Management</span></div>
+                  <div class="profile-actions">
+                    <span class="is-unavailable" aria-disabled="true" title="LinkedIn coming soon">LinkedIn</span>
+                    <a href="member-profile.html?member=dinh-gia-linh">Xem thêm</a>
+                  </div>
+                </div>
+              </article>
           </div>
         </div>
       </section>
@@ -459,7 +481,7 @@
         <section class="site-footer-brand" aria-label="Lab summary">
           <h2>Vin Sustainable and Smart Urban Mobility Lab</h2>
           <p>VinUniversity</p>
-          <p>Advancing sustainable, smart, and human-centered urban mobility through transport behaviour, traffic safety, modelling, economics, and policy research.</p>
+          <p>Advancing intelligent, sustainable, and human-centred urban mobility through behavioural science, artificial intelligence, and data science.</p>
         </section>
         <section class="site-footer-contact" aria-label="Contact">
           <h2>Contact</h2>
