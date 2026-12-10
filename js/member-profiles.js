@@ -99,6 +99,7 @@
       topics: ['Urban Planning', 'Future Mobility', 'Transport Policy & Demand Management'],
       role: 'Research Assistant - Undergraduate Student',
       linkedin: 'https://www.linkedin.com/in/cuki2910/',
+      website: 'https://dangtuankiet.cv',
       github: 'https://github.com/Cuki2910'
     },
     'le-nhat-minh': {
